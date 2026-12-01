@@ -1,0 +1,105 @@
+Member 1: System Architect & Class Designer
+
+• Checklist Requirement: "Identify classes, attributes, methods and relationships before coding."
+• Core Purpose: To design the complete Object-Oriented software blueprint before coding begins so the entire team builds on a clean, unified structure.
+• Specific Responsibilities:
+	1. Identify Core Classes: Splits the system into Person, Student, Subject, and ResultProcessor.
+	2. Define Attributes & Visibility: Specifies data fields and marks sensitive ones private (__student_id, __internal, __external) for encapsulation.
+	3. Define Methods: Plans function signatures (evaluate_subject(), evaluate_student(), class_analytics()) so teammates can code independently.
+	4. Map Relationships: Establishes Inheritance (Student inherits from Person), Composition (Student holds Subject objects), and Aggregation (ResultProcessor manages Student objects).
+
+
+MEMBER 2 – OOP DEVELOPER
+
+
+My Role and Responsibility
+My role in the team is OOP Developer. I am responsible for developing the object-oriented structure of the College Examination and Result Processing System using Python.
+The main objective of my role is to organise student and examination information into reusable classes and objects.
+
+I am responsible for:
+1.Creating at least three classes for the examination system.
+2.Implementing constructors to initialise object attributes.
+3.Applying encapsulation to protect student and examination data.
+4.Implementing inheritance to reuse common properties and methods.
+5.Creating objects and demonstrating relationships between classes.
+6.Providing reusable classes that can be integrated with other team members' modules
+
+
+
+MEMBER 3 - SOFTWARE DEVELOPER
+
+Responsible for designing and implementing at least four meaningful user-defined functions in Python for the College Examination and Result Processing System. Each function performs a specific task, such as validating marks, calculating subject totals, calculating overall percentages and assigning grades. Ensures that the program follows modular programming principles, making the code reusable, organized and easy to maintain.
+
+The 4 meaningfull Functions 
+Function 1: validate_marks()
+Purpose: Checks whether the entered internal and external marks are valid.
+Input: Internal marks and external marks.
+Output: True if marks are valid; otherwise, displays an error or pending status.
+Function 2: calculate_subject_total()
+Purpose: Calculates the total marks obtained in a subject.
+Input: Internal marks and external marks.
+Output: Total marks out of 150.
+Function 3: calculate_percentage()
+Purpose: Calculates the overall percentage obtained by a student.
+Input: Total marks and maximum marks.
+Output: Overall percentage.
+Function 4: calculate_grade()
+Purpose: Assigns a grade based on the percentage obtained.
+Input: Student percentage.
+Output: Grade such as A, B, C or F.
+
+
+
+MEMBER 4 -Analytics Developer 
+ My part covers both the grading logic and the reports and analytics.
+ I take marks that are already validated and turn them into results and reports.
+
+My responsibilities
+Grading:
+  Calculate subject totals and the overall percentage.
+  Give a letter grade from a documented scale (O, A+, A, B+, B, C, F).
+  Decide PASS, FAIL or PENDING by checking internal, external and total marks separately.
+Reports:
+  Produce individual marksheets.
+  Produce a class summary: pass, fail and pending counts, average, and the highest scorer with ties shown.
+  Search and sort records.
+  Bonus: department-wise ranking and CSV export.
+Rules to follow:
+  Missing marks stay pending and are never counted as zero.
+  Handle an empty class and ties for the topper.
+  Apply the same pass and grade rules everywhere.
+Checklist item 4: use lists, dictionaries, conditions and loops sensibly in the code.
+
+
+
+MEMBER 5-Validation and Exception Handling
+
+1. My Role
+My responsibility is validation and exception handling. I check user input before it is used by the result-processing system. The goal is to prevent invalid data from entering the system and to show clear messages instead of allowing the program to crash.
+
+2. Exception Handling
+The int(raw) conversion is placed inside a try block. If the input is not a valid whole number, Python raises ValueError. The except ValueError block catches it, displays a clear message and continues the loop, so the program does not terminate because of that input.
+A blank mark is represented by None. This is different from 0: zero is an actual mark, whereas None means the mark has not been entered yet.
+
+
+Member 6: QA & Test Suite Lead
+
+• Checklist Requirement: "Prepare and execute at least 5 test cases, including valid, invalid and boundary cases."
+• Core Purpose: To verify that the program handles normal inputs, edge cases, and invalid data accurately without crashing.
+
+• Specific Responsibilities:
+	1. Valid Cases: Tests standard student data (e.g., Kavya S101) to confirm totals (161/300), percentages (53.67%), grades (B), and PASS status match expected values.
+	2. Boundary Cases: Tests exact threshold limits (0 marks, 75 max marks, and component minimum 20 marks) to verify pass/fail logic.
+	3. Invalid Input Cases: Tests negative marks, marks > 75, empty names, and duplicate Student IDs to confirm ValueError exceptions trigger properly.
+	4. Special Edge Cases: Tests missing marks (None → PENDING), empty class lists, and tied highest scorers.
+
+
+Member 7: Integration Lead & Demo Coordinator
+
+• Checklist Requirement: "Run the complete program successfully; every team member should be ready to explain the solution."
+• Core Purpose: To combine all teammates' code into one error-free program, verify final outputs, and ensure the entire team is prepared for the faculty demo.
+
+• Specific Responsibilities:
+	1. Module Integration: Connects the data models (Person, Student, Subject), validation logic, grading engine, and test suite into one runnable script.
+	2. End-to-End Execution: Runs the complete program in the virtual environment (venv) and verifies console marksheets, class summaries, and the bonus result_summary.csv file.
+	3. Demo Readiness: Conducts a pre-submission walkthrough so all 7 members understand the code flow and can confidently answer faculty questions.
